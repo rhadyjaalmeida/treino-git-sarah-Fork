@@ -1,1 +1,1 @@
-Fruta favorita do time: abacaxi
+Fruta favorita do time: manga e abacaxi
