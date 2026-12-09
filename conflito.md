@@ -1,1 +1,1 @@
-Fruta favorita do time: ______
+Fruta favorita do time: manga
